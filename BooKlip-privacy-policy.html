@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BooKlip Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f4ee;
+      --panel: #fffdf8;
+      --text: #1e1d1a;
+      --muted: #666156;
+      --line: #dfd8c9;
+      --accent: #c96a2b;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at top left, rgba(201, 106, 43, 0.08), transparent 28%),
+        linear-gradient(180deg, #f8f6f0 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    .hero {
+      margin-bottom: 24px;
+      padding: 28px 30px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255, 253, 248, 0.92);
+      box-shadow: 0 18px 40px rgba(57, 49, 35, 0.08);
+    }
+
+    h1, h2 {
+      margin: 0 0 12px;
+      line-height: 1.15;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      margin-top: 34px;
+    }
+
+    p, li {
+      font-size: 1rem;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .panel {
+      margin-top: 20px;
+      padding: 24px 26px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--panel);
+    }
+
+    ul {
+      margin: 10px 0 0 20px;
+      padding: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(201, 106, 43, 0.12);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .footer {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge">BooKlip for macOS</div>
+      <h1>Privacy Policy</h1>
+      <p class="muted">Last updated: 2026-12-12</p>
+      <p>
+        BooKlip is a local-first macOS productivity app. By default, clipboard items,
+        downloaded-file references, screenshots, voice memos, and app settings are stored on the user's Mac.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>What BooKlip Accesses</h2>
+      <p>BooKlip accesses data only to provide user-requested features.</p>
+      <ul>
+        <li>Clipboard content for clipboard history and item organization</li>
+        <li>Newly downloaded file information when download monitoring is enabled</li>
+        <li>Microphone audio and speech transcription when the user records a voice memo</li>
+        <li>Screen content when the user explicitly uses screenshot or screen-capture features</li>
+        <li>Accessibility access, only if the user grants it, to paste a chosen item into the app the user is typing in</li>
+        <li>App settings and preferences</li>
+        <li>Keychain entries for secure storage of app encryption keys and cloud auth tokens</li>
+        <li>Notification permission state and Apple Push Notification token (for macOS notification registration)</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>How Data Is Used</h2>
+      <ul>
+        <li>To maintain clipboard history and quick access to saved items</li>
+        <li>To detect newly downloaded files when the user enables that feature</li>
+        <li>To record and transcribe voice memos when requested by the user</li>
+        <li>To capture screenshots and import them into the app</li>
+        <li>To save preferences and optional sync settings</li>
+        <li>To securely store sensitive credentials and encryption keys in macOS Keychain</li>
+        <li>To generate link previews (for example, favicon fetch requests for copied URLs)</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Data Sharing and Cloud Sync</h2>
+      <p>
+        BooKlip does not sell personal data and does not use data for advertising or tracking.
+      </p>
+      <p>
+        If the user enables cloud sync, relevant app data may be uploaded to the user's selected
+        provider (Dropbox, Google Drive, or iCloud) only for synchronization and backup purposes.
+        Google Drive sync uses only a hidden app-specific folder; BooKlip cannot read the user's other Drive files.
+      </p>
+      <p>
+        BooKlip does not operate its own backend for storing your clipboard history.
+      </p>
+    </section>
+
+    <section class="panel">
+      <h2>Network Features</h2>
+      <ul>
+        <li>Optional cloud sync uploads/downloads data to Dropbox, Google Drive, or iCloud only when enabled</li>
+        <li>In-app purchases are processed by Apple; BooKlip does not receive payment information</li>
+        <li>Optional URL previews may request favicon/preview resources from public web endpoints</li>
+        <li>macOS notification registration communicates with Apple push infrastructure to obtain a device token</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Permissions</h2>
+      <ul>
+        <li>Screen capture permission is used only for screenshot or screen-capture features</li>
+        <li>Microphone permission is used only for voice memo recording</li>
+        <li>Speech recognition permission is used only for voice memo transcription; Apple may process the audio for recognition</li>
+        <li>Accessibility permission is optional and used only to paste a chosen item into the frontmost app</li>
+        <li>Notification permission is used only for app notifications when enabled by the user</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Data Security</h2>
+      <ul>
+        <li>Local app data is stored on the user's Mac (Application Support)</li>
+        <li>Sensitive text patterns may be encrypted before storage</li>
+        <li>Encryption keys and cloud auth tokens are stored in macOS Keychain</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Your Choices</h2>
+      <ul>
+        <li>You can disable clipboard monitoring, download monitoring, or voice memo features in the app</li>
+        <li>You can choose whether to enable Dropbox, Google Drive, or iCloud sync, and disconnect at any time</li>
+        <li>You can delete saved items and local data from within the app</li>
+      </ul>
+    </section>
+
+    <p class="footer">
+      If you publish this page, use its public URL as the Privacy Policy URL in App Store Connect.
+    </p>
+  </main>
+</body>
+</html>
